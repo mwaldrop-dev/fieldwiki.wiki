@@ -1,5 +1,5 @@
 * Home
-* [Onboarding Roadmap](Onboarding-Roadmap.md)
+* [Onboarding Roadmap](Onboarding-Roadmap)
 * Presentations
 * Customer Info
 * Personal Pages
